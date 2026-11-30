@@ -1,9 +1,6 @@
 # Written by merch\site_sync.py from rollout.json. Don't edit by hand.
 # next_up: the next dogs whose merch goes into the Etsy shop (shown as "Next up" on /merchandise/).
 next_up:
-- page_n: 26
-  book_title: Ear Radar Activated
-  date: '2026-11-29'
 - page_n: 12
   book_title: Best Flower
   date: '2026-11-30'
