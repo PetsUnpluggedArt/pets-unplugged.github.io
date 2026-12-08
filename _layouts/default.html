@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mulish:wght@400;600;700;800&display=swap">
-    <link rel="stylesheet" href="/assets/css/pu.css?v=4">
+    <link rel="stylesheet" href="/assets/css/pu.css?v=5">
     <script src="/assets/js/pu.js?v=3" defer></script>
     <script src="/assets/js/lang.js?v=1" defer></script>
     <script src="/assets/js/rotation.js?v=1" defer></script>
@@ -53,7 +53,7 @@
                 <a class="nav-pet" href="{{ lp }}/your-pet/"{% if u contains '/your-pet/' %} aria-current="page"{% endif %}>{{ t.nav_pet }}</a>
             </nav>
             <div class="hdr-right">
-                <span class="chip app-chip">{{ t.app_soon }}</span>
+                <a class="chip app-chip" href="{{ lp }}/app/"{% if u contains '/app/' %} aria-current="page"{% endif %}>{{ t.app_soon }}</a>
                 {% include lang-switch.html where="header" %}
                 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" data-menu>
                     <span class="sr-only">{{ t.menu }}</span>
@@ -81,7 +81,7 @@
             <div>
                 <span class="brand">Pets Unplugged</span>
                 <span class="line"><span class="w1">{{ t.w1 }}</span> <span class="w2">{{ t.w2 }}</span> <span class="w3">{{ t.w3 }}</span></span>
-                <span>{{ t.ftr_brand }}</span>
+                {% assign app_txt = t.app_soon | append: "." %}{% capture app_link %}<a href="{{ lp }}/app/">{{ t.app_soon }}</a>.{% endcapture %}<span>{{ t.ftr_brand | replace: app_txt, app_link }}</span>
                 {% include lang-switch.html where="footer" %}
             </div>
             <div>

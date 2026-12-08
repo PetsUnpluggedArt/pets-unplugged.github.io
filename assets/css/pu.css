@@ -105,6 +105,8 @@ h1, .h1 { font-family: var(--display); font-weight: 800; font-size: 44px; line-h
 .nav .nav-pet, .mnav .nav-pet { color: var(--purple); }
 .hdr-right { display: flex; align-items: center; gap: 10px; }
 .app-chip { display: none; background: var(--sky); border-color: var(--sky); }
+a.app-chip { text-decoration: none; }
+a.app-chip:hover, a.app-chip[aria-current="page"] { border-color: var(--ink); color: var(--ink); }
 .menu-btn { width: 48px; height: 48px; border-radius: 24px; border: 2px solid var(--ink); background: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; color: var(--ink); }
 .mnav { border-top: 2px solid var(--ink); background: #fff; }
 .mnav[hidden] { display: none; }

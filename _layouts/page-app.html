@@ -1,0 +1,97 @@
+---
+layout: default
+---
+{% include i18n.html %}{% assign a = site.data.app_soon[lang] %}
+{% comment %}
+  "App coming soon" page (/app/ in 4 languages). Words: _data/app_soon.yml. Pictures: assets/img/app/ (made from the
+  approved kid screens of the app mockups: Home, Pick a sound and a move, Magic happening, the movie).
+  The sign-up is the same Brevo form as the home page (form-start/form-end includes).
+{% endcomment %}
+<link rel="stylesheet" href="/assets/css/app-soon.css?v=1">
+
+<section class="wrap app-hero">
+  <div class="app-hero-text">
+    <span class="chip chip-sky">{{ a.chip }}</span>
+    <h1>{{ a.h1 }}</h1>
+    <p class="lead">{{ a.lead }}</p>
+    <div class="row" style="margin-top: 26px"><a class="btn" href="#app-signup">{{ a.cta }}</a></div>
+    <p class="muted app-today">{{ a.today }} <a href="{{ lp }}/free/">{{ a.today_link }}</a></p>
+  </div>
+  <figure class="app-phone-fig app-hero-phone">
+    <div class="app-video-box">
+      <video class="app-phone" data-app-video muted loop playsinline preload="none" width="600" height="1256" poster="/assets/img/app/app-home-poster.webp" aria-label="{{ a.home_alt }}">
+        <source src="/assets/img/app/app-home.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="app-toggle" data-app-toggle data-pause="{{ a.pause }}" data-play="{{ a.play }}" aria-label="{{ a.play }}" hidden>
+        <svg class="i-pause" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+        <svg class="i-play" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <figcaption><span class="chip">{{ a.preview }}</span> {{ a.cap_home }}</figcaption>
+  </figure>
+</section>
+
+<section class="band-sky">
+  <div class="wrap" style="padding-top: 56px; padding-bottom: 56px">
+    <h2 class="h2">{{ a.what_h }}</h2>
+    <ul class="app-feats">
+      <li class="page pad">
+        <svg class="app-ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="6" fill="#FF6FB1" stroke="#1B1820" stroke-width="2.5"/><path d="M5 17h38M5 31h38" stroke="#1B1820" stroke-width="2.5"/><path d="M20 19l9 5-9 5z" fill="#fff" stroke="#1B1820" stroke-width="2" stroke-linejoin="round"/></svg>
+        <h3 class="app-feat-h">{{ a.f1_h }}</h3><p>{{ a.f1_p }}</p>
+      </li>
+      <li class="page pad">
+        <svg class="app-ico" width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22c0-8 6-12 18-12s18 4 18 12v12c0 12-8 20-18 20S14 46 14 34z" fill="#C98A4B" stroke="#1B1820" stroke-width="3"/><path d="M14 22c-6 2-9 10-6 18l7-4zM50 22c6 2 9 10 6 18l-7-4z" fill="#7A4A23" stroke="#1B1820" stroke-width="3" stroke-linejoin="round"/><circle cx="25" cy="30" r="3" fill="#1B1820"/><circle cx="39" cy="30" r="3" fill="#1B1820"/><ellipse cx="32" cy="38" rx="4" ry="3" fill="#1B1820"/></svg>
+        <h3 class="app-feat-h">{{ a.f2_h }}</h3><p>{{ a.f2_p }}</p>
+      </li>
+      <li class="page pad">
+        <svg class="app-ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="5" width="22" height="12" rx="2" fill="#fff" stroke="#1B1820" stroke-width="2.5"/><rect x="5" y="16" width="38" height="18" rx="5" fill="#FFD84D" stroke="#1B1820" stroke-width="2.5"/><rect x="13" y="28" width="22" height="15" rx="2" fill="#fff" stroke="#1B1820" stroke-width="2.5"/><path d="M18 34h12M18 38h8" stroke="#1B1820" stroke-width="2"/></svg>
+        <h3 class="app-feat-h">{{ a.f3_h }}</h3><p>{{ a.f3_p }}</p>
+      </li>
+      <li class="page pad">
+        <svg class="app-ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22L42 6 30 42l-7-14z" fill="#6EC6F5" stroke="#1B1820" stroke-width="2.5" stroke-linejoin="round"/><path d="M23 28l19-22" stroke="#1B1820" stroke-width="2.5"/></svg>
+        <h3 class="app-feat-h">{{ a.f4_h }}</h3><p>{{ a.f4_p }}</p>
+      </li>
+      <li class="page pad">
+        <svg class="app-ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="21" width="30" height="22" rx="5" fill="#4CCB7F" stroke="#1B1820" stroke-width="2.5"/><path d="M15 21v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#1B1820" stroke-width="2.5"/><circle cx="24" cy="31" r="3" fill="#1B1820"/><path d="M24 33v4" stroke="#1B1820" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3 class="app-feat-h">{{ a.f5_h }}</h3><p>{{ a.f5_p }}</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2 class="h2">{{ a.peek_h }}</h2>
+  <p class="lead">{{ a.peek_p }}{% if a.lang_note != "" %} {{ a.lang_note }}{% endif %}</p>
+  <div class="app-shots" role="region" aria-label="{{ a.peek_label }}" tabindex="0">
+    <figure class="app-phone-fig">
+      <img class="app-phone" src="/assets/img/app/app-sound.webp" alt="{{ a.sound_alt }}" width="600" height="1255" loading="lazy">
+      <figcaption><span class="chip">{{ a.preview }}</span> {{ a.cap_sound }}</figcaption>
+    </figure>
+    <figure class="app-phone-fig">
+      <img class="app-phone" src="/assets/img/app/app-making.webp" alt="{{ a.making_alt }}" width="600" height="1255" loading="lazy">
+      <figcaption><span class="chip">{{ a.preview }}</span> {{ a.cap_making }}</figcaption>
+    </figure>
+    <figure class="app-phone-fig">
+      <img class="app-phone" src="/assets/img/app/app-movie.webp" alt="{{ a.movie_alt }}" width="600" height="1255" loading="lazy">
+      <figcaption><span class="chip">{{ a.preview }}</span> {{ a.cap_movie }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sec sec-end" id="app-signup">
+  <div class="page pad split" style="gap: 28px">
+    <div style="flex: 1 1 340px">
+      <h2 class="h2" style="font-size: 34px">{{ a.su_h }}</h2>
+      <p style="margin: 8px 0 0; font-size: 17px; color: var(--text2)">{{ a.su_p }}</p>
+      <p class="small muted" style="margin: 12px 0 0">{{ t.parents_forms }}</p>
+    </div>
+    <div style="flex: 1 1 340px">
+      {% include form-start.html kind="app" label=a.form_label class="" fclass="inline-form" %}
+        <label for="app-email" class="sr-only">{{ t.your_email }}</label>
+        <input id="app-email" name="EMAIL" class="field" type="email" autocomplete="email" placeholder="{{ t.email_ph }}" required>
+        <button type="submit" class="btn">{{ a.btn }}</button>
+      {% include form-end.html kind="app" %}
+    </div>
+  </div>
+</section>
+<script src="/assets/js/app-soon.js?v=1" defer></script>
