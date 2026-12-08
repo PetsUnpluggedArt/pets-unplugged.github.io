@@ -12,8 +12,9 @@
 .app-phone-fig figcaption .chip { min-height: 24px; padding: 0 10px; font-size: 12px; margin-right: 4px; vertical-align: 1px; background: #FFE3A3; }
 .app-hero-phone { flex: 0 1 300px; width: 100%; max-width: 300px; margin: 0 auto; }
 .app-video-box { position: relative; }
+.app-video-box:has(.app-toggle:not([hidden])) { padding-bottom: 52px; }  /* the button sits under the phone */
 .app-video-box video { background: transparent; }
-.app-toggle { position: absolute; right: 10px; bottom: 10px; width: 44px; height: 44px; border-radius: 22px; border: 2px solid #fff; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.app-toggle { position: absolute; right: 0; bottom: 0; width: 44px; height: 44px; border-radius: 22px; border: 2px solid #fff; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
 .app-toggle .i-play { display: none; }
 .app-toggle.paused .i-play { display: block; }
 .app-toggle.paused .i-pause { display: none; }

@@ -7,7 +7,7 @@ layout: default
   approved kid screens of the app mockups: Home, Pick a sound and a move, Magic happening, the movie).
   The sign-up is the same Brevo form as the home page (form-start/form-end includes).
 {% endcomment %}
-<link rel="stylesheet" href="/assets/css/app-soon.css?v=1">
+<link rel="stylesheet" href="/assets/css/app-soon.css?v=2">
 
 <section class="wrap app-hero">
   <div class="app-hero-text">
@@ -19,7 +19,7 @@ layout: default
   </div>
   <figure class="app-phone-fig app-hero-phone">
     <div class="app-video-box">
-      <video class="app-phone" data-app-video muted loop playsinline preload="none" width="600" height="1256" poster="/assets/img/app/app-home-poster.webp" aria-label="{{ a.home_alt }}">
+      <video class="app-phone" data-app-video muted loop playsinline preload="none" width="600" height="1256" poster="/assets/img/app/app-home-poster.webp" role="img" aria-label="{{ a.home_alt }}">
         <source src="/assets/img/app/app-home.mp4" type="video/mp4">
       </video>
       <button type="button" class="app-toggle" data-app-toggle data-pause="{{ a.pause }}" data-play="{{ a.play }}" aria-label="{{ a.play }}" hidden>

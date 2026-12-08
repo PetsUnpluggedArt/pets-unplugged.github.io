@@ -40,6 +40,15 @@ test('honest words: no credits, prices, launch dates, iPhone, or Biscuit', () =>
   for (const l of LANGS) for (const [k, v] of Object.entries(w[l])) assert.ok(!bad.test(v), l + '.' + k + ': ' + v);
 });
 
+test('footer link: every ftr_brand ends with app_soon + "." (default.html swaps that ending for the /app/ link)', () => {
+  for (const l of LANGS) {
+    const y = fs.readFileSync(path.join(root, '_data', 'i18n', l + '.yml'), 'utf8');
+    const get = (k) => { const m = y.match(new RegExp('^  ' + k + ': (.*)$', 'm')); return m && m[1].trim().replace(/^'(.*)'$/, '$1'); };
+    const brand = get('ftr_brand'), soon = get('app_soon');
+    assert.ok(brand && soon && brand.endsWith(soon + '.'), l + ': "' + brand + '" should end with "' + soon + '."');
+  }
+});
+
 test('the four pages point at the app layout with the right language and URL', () => {
   for (const l of LANGS) {
     const f = l === 'en' ? 'app.html' : path.join(l, 'app.html');
