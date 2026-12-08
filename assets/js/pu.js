@@ -110,13 +110,13 @@
   };
   brevo.forEach(function (form) {
     var key = form.getAttribute('data-sitekey');
-    var msg = form.querySelector('.form-msg');
+    var box = form.querySelector('.form-msg'); // not "msg": that name is the words helper above
     var btn = form.querySelector('[type=submit]');
     var say = function (text, ok) {
-      if (!msg) return;
-      msg.textContent = text;
-      msg.className = 'form-msg ' + (ok ? 'ok' : 'bad');
-      msg.hidden = false;
+      if (!box) return;
+      box.textContent = text;
+      box.className = 'form-msg ' + (ok ? 'ok' : 'bad');
+      box.hidden = false;
     };
     form.addEventListener('focusin', function () { loadCaptcha(key); });
     form.addEventListener('submit', function (e) {
