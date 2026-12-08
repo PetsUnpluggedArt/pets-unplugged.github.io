@@ -11,6 +11,7 @@ layout: default
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/css/app-banner.css?v=1">
 
 <section class="wrap hero">
   <div class="hero-text">
@@ -19,6 +20,26 @@ layout: default
     <div class="row" style="margin-top: 30px"><a class="btn" href="{{ lp }}/free/">{{ t.home_cta_free }}</a><a class="btn2" href="{{ lp }}/books/">{{ t.home_cta_books }}</a></div>
     <p class="muted" style="margin: 18px 0 0; font-size: 15px">{{ t.home_noapp }}</p>
   </div>
+  {% comment %} App announcement. Phones: between the hero's words and the slider. From 900px: its own row under
+    the hero (app-banner.css). Words: _data/app_soon.yml (bn_*). Desktop may loop the /app/ clip (app-banner.js). {% endcomment %}
+  {% assign a = site.data.app_soon[lang] %}
+  <aside class="app-banner" aria-labelledby="app-banner-h">
+    <svg class="ab-tw ab-tw1" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 6 5 10 11 11-6 1-10 5-11 11-1-6-5-10-11-11 6-1 10-5 11-11z" fill="#FFD84D" stroke="#1B1820" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <svg class="ab-tw ab-tw2" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 6 5 10 11 11-6 1-10 5-11 11-1-6-5-10-11-11 6-1 10-5 11-11z" fill="#FF6FB1" stroke="#1B1820" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <svg class="ab-tw ab-tw3" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 6 5 10 11 11-6 1-10 5-11 11-1-6-5-10-11-11 6-1 10-5 11-11z" fill="#fff" stroke="#1B1820" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <figure class="ab-fig">
+      <div class="ab-media" data-ab-media data-src="/assets/img/app/app-home.mp4" data-poster="/assets/img/app/app-home-poster.webp">
+        <img class="ab-phone" src="/assets/img/app/app-home.webp" alt="{{ a.bn_alt }}" width="600" height="1255" decoding="async">
+      </div>
+      <figcaption><span class="chip ab-prev">{{ a.preview }}</span><button type="button" class="ab-toggle" data-ab-toggle data-pause="{{ a.pause }}" data-play="{{ a.play }}" aria-label="{{ a.pause }}" hidden><svg class="i-pause" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg><svg class="i-play" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></figcaption>
+    </figure>
+    <div class="ab-text">
+      <span class="chip ab-new">{{ a.bn_new }}</span>
+      <h2 class="ab-h" id="app-banner-h">{{ a.h1 }}</h2>
+      <p class="ab-p">{{ a.bn_p }}</p>
+      <a class="btn ab-btn" href="{{ lp }}/app/">{{ a.bn_btn }}</a>
+    </div>
+  </aside>
   <figure class="slider" data-slider>
     <div class="page slider-box">
       <img src="/assets/img/pages/paws-11-line-slider.jpg" srcset="/assets/img/pages/paws-11-line-slider.jpg 450w, /assets/img/pages/paws-11-line-slider-2x.jpg 900w" sizes="(max-width: 480px) 100vw, 440px" alt="{{ t.home_slider_alt1 }}" width="450" height="600" fetchpriority="high">
@@ -137,3 +158,4 @@ layout: default
     </div>
   </div>
 </section>
+<script src="/assets/js/app-banner.js?v=1" defer></script>

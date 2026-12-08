@@ -36,7 +36,7 @@ test('every language has the same keys, and only lang_note may be empty', () => 
 
 test('honest words: no credits, prices, launch dates, iPhone, or Biscuit', () => {
   const w = readWords();
-  const bad = /credit|cr[ée]dito|guthaben|\$|€|\biphone\b|app store|ios\b|biscuit|\b20\d\d\b|january|february|march|april|june|july|august|september|october|november|december/i;
+  const bad = /credit|cr[ée]dito|guthaben|\$|€|\biphone\b|app store|\bios\b|biscuit|\b20\d\d\b|january|february|march|april|june|july|august|september|october|november|december/i;
   for (const l of LANGS) for (const [k, v] of Object.entries(w[l])) assert.ok(!bad.test(v), l + '.' + k + ': ' + v);
 });
 
@@ -47,6 +47,20 @@ test('footer link: every ftr_brand ends with app_soon + "." (default.html swaps 
     const brand = get('ftr_brand'), soon = get('app_soon');
     assert.ok(brand && soon && brand.endsWith(soon + '.'), l + ': "' + brand + '" should end with "' + soon + '."');
   }
+});
+
+test('home page app announcement: in the hero before the slider, words in every language, button to /app/', () => {
+  const w = readWords();
+  for (const l of LANGS) for (const k of ['bn_new', 'bn_p', 'bn_btn', 'bn_alt', 'h1', 'preview']) assert.ok(w[l][k], l + '.' + k);
+  const s = fs.readFileSync(path.join(root, '_layouts', 'page-home.html'), 'utf8');
+  const hero = s.slice(s.indexOf('<section class="wrap hero">'), s.indexOf('</section>', s.indexOf('<section class="wrap hero">')));
+  const i = hero.indexOf('<aside class="app-banner"');
+  assert.ok(i > hero.indexOf('class="hero-text"') && i < hero.indexOf('class="slider"'), 'banner between hero words and slider');
+  const aside = hero.slice(i, hero.indexOf('</aside>', i));
+  assert.match(aside, /<a class="btn ab-btn" href="\{\{ lp \}\}\/app\/">\{\{ a\.bn_btn \}\}<\/a>/);
+  assert.match(aside, /src="\/assets\/img\/app\/app-home\.webp" alt="\{\{ a\.bn_alt \}\}"/);
+  assert.match(s, /assets\/css\/app-banner\.css/);
+  assert.match(s, /assets\/js\/app-banner\.js/);
 });
 
 test('the four pages point at the app layout with the right language and URL', () => {

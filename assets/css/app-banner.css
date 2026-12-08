@@ -1,0 +1,50 @@
+/* App announcement on the home page (_layouts/page-home.html, inside .hero). Colors of the app's kid screens:
+   sky blue, sunny yellow, pink, purple, chunky ink borders. Phones: it sits between the hero's words and the
+   slider. From 900px: a full-width row under the hero (order 3). */
+.app-banner { position: relative; flex: 1 1 100%; min-width: 0; display: flex; align-items: center; gap: 14px;
+  padding: 16px 16px 16px 14px; border: 3px solid var(--ink); border-radius: 22px; box-shadow: 4px 4px 0 var(--ink);
+  background: radial-gradient(circle at 12% 30%, #fff 0 34px, transparent 35px), linear-gradient(135deg, #8FD3F7 0%, #BFE3F5 55%, #D9EFFA 100%); }
+.ab-fig { margin: 0; flex: 0 0 96px; position: relative; z-index: 1; }
+.ab-media { position: relative; transform: rotate(-4deg); }
+.ab-media::before { content: ""; position: absolute; left: -10%; right: -10%; top: 12%; bottom: 8%; border-radius: 50%; background: #FF6FB1; border: 2px solid var(--ink); z-index: -1; transform: rotate(8deg); }
+.ab-phone { display: block; width: 100%; height: auto; }
+.ab-media video { background: transparent; border-radius: 10.8% / 5.2%; }  /* the mp4 has no transparency: round off its corners like the phone's (65px of 600x1256) */
+.ab-fig figcaption { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; }
+.ab-prev { min-height: 22px; padding: 0 8px; font-size: 11px; background: #FFE3A3; white-space: nowrap; }
+.ab-toggle { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 17px; border: 2px solid #fff; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.ab-toggle[hidden] { display: none; }
+.ab-toggle .i-play { display: none; }
+.ab-toggle.paused .i-play { display: block; }
+.ab-toggle.paused .i-pause { display: none; }
+.ab-toggle:focus-visible, .ab-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 6px #fff; }
+.ab-text { flex: 1 1 0; min-width: 0; position: relative; z-index: 1; }
+.ab-new { min-height: 24px; padding: 0 10px; font-size: 12px; background: #FFD84D; text-transform: uppercase; letter-spacing: .04em; }
+.ab-h { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.05; margin: 8px 0 0; color: var(--ink); }
+.ab-p { margin: 6px 0 0; font-size: 15px; line-height: 1.4; color: #2f2b36; }
+.ab-btn { margin-top: 12px; min-height: 44px; padding: 0 18px; font-size: 15px; }
+.ab-tw { position: absolute; z-index: 2; pointer-events: none; }
+.ab-tw1 { top: -13px; right: 22px; }
+.ab-tw2 { bottom: 10px; right: 12px; }
+.ab-tw3 { top: 10px; left: 92px; }
+@media (prefers-reduced-motion: no-preference) {
+  .ab-tw { animation: ab-twinkle 2.4s ease-in-out infinite; }
+  .ab-tw2 { animation-delay: .8s; }
+  .ab-tw3 { animation-delay: 1.6s; }
+}
+@keyframes ab-twinkle { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(.7) rotate(20deg); } }
+@media (min-width: 480px) { .ab-fig { flex-basis: 110px; } .ab-h { font-size: 25px; } .ab-tw3 { left: 108px; } }
+@media (min-width: 900px) {
+  .app-banner { order: 3; gap: 36px; padding: 22px 40px 20px 44px; border-radius: 26px; box-shadow: 6px 6px 0 var(--ink);
+    background: radial-gradient(circle at 9% 40%, #fff 0 70px, transparent 71px), linear-gradient(120deg, #8FD3F7 0%, #BFE3F5 50%, #D9EFFA 100%); }
+  .ab-fig { flex-basis: 118px; }
+  .ab-toggle { width: 40px; height: 40px; flex-basis: 40px; border-radius: 20px; }
+  .ab-fig figcaption { margin: 10px -30px 0; }  /* room for "Vista previa" + the pause button side by side */
+  .ab-text { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 32px; align-items: center; }
+  .ab-new, .ab-h, .ab-p { grid-column: 1; justify-self: start; }
+  .ab-h { font-size: 36px; margin-top: 10px; }
+  .ab-p { font-size: 18px; margin-top: 8px; max-width: 560px; }
+  .ab-btn { grid-column: 2; grid-row: 1 / span 3; margin: 0; min-height: 52px; padding: 0 26px; font-size: 17px; }
+  .ab-tw1 { top: -15px; right: 70px; width: 32px; height: 32px; }
+  .ab-tw2 { bottom: 16px; right: 220px; width: 22px; height: 22px; }
+  .ab-tw3 { top: 18px; left: 160px; width: 20px; height: 20px; }
+}
