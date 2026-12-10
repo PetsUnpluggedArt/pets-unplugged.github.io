@@ -17,5 +17,5 @@ description: "Pompom tote bag with the art from PAWS page 1. Printed when you or
 blurb: "The art from “Pompom” (PAWS page 1), starring Scout, on a canvas tote bag. Printed when you order it."
 printify_id: "6af26ba9566e1161c9044644"
 etsy_listing_id: "4620604444"
-mockup_src: "https://images.printify.com/mockup/6af26ba9566e1161c9044644/101409/93895/shih-tzu-tote-bag-pompom-dog-line-art-canvas-tote-shih-tzu-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26ba9566e1161c9044644/101409/109938/shih-tzu-tote-bag-pompom-dog-line-art-canvas-tote-shih-tzu-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

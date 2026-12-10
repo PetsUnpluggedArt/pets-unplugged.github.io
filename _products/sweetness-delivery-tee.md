@@ -17,5 +17,5 @@ description: "Sweetness Delivery tee with the art from PAWS page 28. Printed whe
 blurb: "The art from “Sweetness Delivery” (PAWS page 28), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26d01dfb4b5578a0e300e"
 etsy_listing_id: "4626495527"
-mockup_src: "https://images.printify.com/mockup/6af26d01dfb4b5578a0e300e/18542/102044/puppy-in-basket-t-shirt-sweetness-delivery-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26d01dfb4b5578a0e300e/18542/92584/puppy-in-basket-t-shirt-sweetness-delivery-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

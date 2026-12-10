@@ -17,5 +17,5 @@ description: "Pompom tee with the art from PAWS page 1. Printed when you order i
 blurb: "The art from “Pompom” (PAWS page 1), starring Scout, on a soft unisex tee. Printed when you order it."
 printify_id: "6af26ba49719512fd60ebd42"
 etsy_listing_id: "4620597943"
-mockup_src: "https://images.printify.com/mockup/6af26ba49719512fd60ebd42/18542/102044/shih-tzu-t-shirt-pompom-dog-line-art-shirt-shih-tzu-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26ba49719512fd60ebd42/18542/92584/shih-tzu-t-shirt-pompom-dog-line-art-shirt-shih-tzu-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

@@ -17,5 +17,5 @@ description: "Sweater tee with the art from PAWS page 18. Printed when you order
 blurb: "The art from “Sweater” (PAWS page 18), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26b790e1ec3019d094ce8"
 etsy_listing_id: "4619782991"
-mockup_src: "https://images.printify.com/mockup/6af26b790e1ec3019d094ce8/18542/102044/pomeranian-t-shirt-sweater-dog-line-art-shirt-pomeranian-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26b790e1ec3019d094ce8/18542/92584/pomeranian-t-shirt-sweater-dog-line-art-shirt-pomeranian-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

@@ -17,5 +17,5 @@ description: "Nap Master Supreme kids tee with the art from PAWS page 10. Printe
 blurb: "The art from “Nap Master Supreme” (PAWS page 10), starring Thomas, on a kids' tee. Printed when you order it."
 printify_id: "6af26bbc65e5e501d503c206"
 etsy_listing_id: "4621097779"
-mockup_src: "https://images.printify.com/mockup/6af26bbc65e5e501d503c206/42519/105377/kids-pug-t-shirt-nap-master-supreme-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26bbc65e5e501d503c206/42519/109408/kids-pug-t-shirt-nap-master-supreme-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

@@ -17,5 +17,5 @@ description: "Puddles mug with the art from PAWS page 27. Printed when you order
 blurb: "The art from “Puddles” (PAWS page 27), on a ceramic mug. Printed when you order it."
 printify_id: "6af26c80bc9cdf480e0a0d75"
 etsy_listing_id: "4624732119"
-mockup_src: "https://images.printify.com/mockup/6af26c80bc9cdf480e0a0d75/65216/6310/puppy-in-raincoat-mug-puddles-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c80bc9cdf480e0a0d75/65216/71754/puppy-in-raincoat-mug-puddles-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

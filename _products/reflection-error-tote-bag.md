@@ -17,5 +17,5 @@ description: "Reflection Error tote bag with the art from PAWS page 24. Printed 
 blurb: "The art from “Reflection Error” (PAWS page 24), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26e050e1ec3019d0950a1"
 etsy_listing_id: "4629369488"
-mockup_src: "https://images.printify.com/mockup/6af26e050e1ec3019d0950a1/101409/93895/puppy-at-the-pond-tote-bag-reflection-error-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26e050e1ec3019d0950a1/101409/109938/puppy-at-the-pond-tote-bag-reflection-error-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

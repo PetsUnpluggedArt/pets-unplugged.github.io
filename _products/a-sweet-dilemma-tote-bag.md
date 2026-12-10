@@ -17,5 +17,5 @@ description: "A Sweet Dilemma tote bag with the art from PAWS page 4. Printed wh
 blurb: "The art from “A Sweet Dilemma” (PAWS page 4), starring Ponchik and Cherry, on a canvas tote bag. Printed when you order it."
 printify_id: "6af26c943ed2916be40d2e18"
 etsy_listing_id: "4625018564"
-mockup_src: "https://images.printify.com/mockup/6af26c943ed2916be40d2e18/101409/93895/cuddling-puppies-tote-bag-a-sweet-dilemma-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c943ed2916be40d2e18/101409/109938/cuddling-puppies-tote-bag-a-sweet-dilemma-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

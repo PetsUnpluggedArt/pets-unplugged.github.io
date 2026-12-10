@@ -17,5 +17,5 @@ description: "Puddles kids tee with the art from PAWS page 27. Printed when you 
 blurb: "The art from “Puddles” (PAWS page 27), on a kids' tee. Printed when you order it."
 printify_id: "6af26c7c6060004898047634"
 etsy_listing_id: "4624731681"
-mockup_src: "https://images.printify.com/mockup/6af26c7c6060004898047634/42519/105377/kids-puppy-in-raincoat-t-shirt-puddles-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c7c6060004898047634/42519/109408/kids-puppy-in-raincoat-t-shirt-puddles-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

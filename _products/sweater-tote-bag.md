@@ -17,5 +17,5 @@ description: "Sweater tote bag with the art from PAWS page 18. Printed when you 
 blurb: "The art from “Sweater” (PAWS page 18), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26b7e963ef19c0a0c4b23"
 etsy_listing_id: "4619783239"
-mockup_src: "https://images.printify.com/mockup/6af26b7e963ef19c0a0c4b23/101409/93895/pomeranian-tote-bag-sweater-dog-line-art-canvas-tote-pomeranian-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26b7e963ef19c0a0c4b23/101409/109938/pomeranian-tote-bag-sweater-dog-line-art-canvas-tote-pomeranian-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

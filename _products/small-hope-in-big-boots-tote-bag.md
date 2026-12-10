@@ -17,5 +17,5 @@ description: "Small Hope in Big Boots tote bag with the art from PAWS page 9. Pr
 blurb: "The art from “Small Hope in Big Boots” (PAWS page 9), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26c69963ef19c0a0c4bc4"
 etsy_listing_id: "4624232265"
-mockup_src: "https://images.printify.com/mockup/6af26c69963ef19c0a0c4bc4/101409/93895/puppy-in-boot-tote-bag-small-hope-in-big-boots-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c69963ef19c0a0c4bc4/101409/109938/puppy-in-boot-tote-bag-small-hope-in-big-boots-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

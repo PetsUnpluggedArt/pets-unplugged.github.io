@@ -17,5 +17,5 @@ description: "Royal Fluffiness kids tee with the art from PAWS page 21. Printed 
 blurb: "The art from “Royal Fluffiness” (PAWS page 21), on a kids' tee. Printed when you order it."
 printify_id: "6af26c520e1ec3019d094dbd"
 etsy_listing_id: "4623956597"
-mockup_src: "https://images.printify.com/mockup/6af26c520e1ec3019d094dbd/42519/105377/kids-poodle-t-shirt-royal-fluffiness-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c520e1ec3019d094dbd/42519/109408/kids-poodle-t-shirt-royal-fluffiness-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

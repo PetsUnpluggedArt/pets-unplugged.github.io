@@ -17,5 +17,5 @@ description: "Two-Minute Boss Mode tee with the art from PAWS page 30. Printed w
 blurb: "The art from “Two-Minute Boss Mode” (PAWS page 30), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26bf165e5e501d503c261"
 etsy_listing_id: "4622123689"
-mockup_src: "https://images.printify.com/mockup/6af26bf165e5e501d503c261/18542/102044/golden-retriever-t-shirt-two-minute-boss-mode-dog-line-art-shirt-golden-retriever-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26bf165e5e501d503c261/18542/92584/golden-retriever-t-shirt-two-minute-boss-mode-dog-line-art-shirt-golden-retriever-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

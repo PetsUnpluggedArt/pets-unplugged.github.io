@@ -17,5 +17,5 @@ description: "Small Dog, Big Duty kids tee with the art from PAWS page 25. Print
 blurb: "The art from “Small Dog, Big Duty” (PAWS page 25), on a kids' tee. Printed when you order it."
 printify_id: "6af26c2b9719512fd60ebdd4"
 etsy_listing_id: "4623214576"
-mockup_src: "https://images.printify.com/mockup/6af26c2b9719512fd60ebdd4/42519/105377/kids-yorkie-t-shirt-small-dog-big-duty-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c2b9719512fd60ebdd4/42519/109408/kids-yorkie-t-shirt-small-dog-big-duty-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

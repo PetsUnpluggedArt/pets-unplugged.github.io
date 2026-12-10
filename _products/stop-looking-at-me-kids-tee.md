@@ -17,5 +17,5 @@ description: "Stop Looking at Me kids tee with the art from PAWS page 17. Printe
 blurb: "The art from “Stop Looking at Me” (PAWS page 17), on a kids' tee. Printed when you order it."
 printify_id: "6af26cec3ed2916be40d2eca"
 etsy_listing_id: "4626280951"
-mockup_src: "https://images.printify.com/mockup/6af26cec3ed2916be40d2eca/42519/105377/kids-fluffy-puppy-t-shirt-stop-looking-at-me-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26cec3ed2916be40d2eca/42519/109408/kids-fluffy-puppy-t-shirt-stop-looking-at-me-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

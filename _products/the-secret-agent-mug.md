@@ -17,5 +17,5 @@ description: "The Secret Agent mug with the art from PAWS page 3. Printed when y
 blurb: "The art from “The Secret Agent” (PAWS page 3), starring Maya, on a ceramic mug. Printed when you order it."
 printify_id: "6af26d69963ef19c0a0c4d92"
 etsy_listing_id: "4627633563"
-mockup_src: "https://images.printify.com/mockup/6af26d69963ef19c0a0c4d92/65216/6310/secret-agent-dog-mug-the-secret-agent-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d69963ef19c0a0c4d92/65216/71754/secret-agent-dog-mug-the-secret-agent-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

@@ -17,5 +17,5 @@ description: "Double Cuteness tote bag with the art from PAWS page 19. Printed w
 blurb: "The art from “Double Cuteness” (PAWS page 19), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26cd0566e1161c904476b"
 etsy_listing_id: "4625812328"
-mockup_src: "https://images.printify.com/mockup/6af26cd0566e1161c904476b/101409/93895/two-puppies-tote-bag-double-cuteness-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26cd0566e1161c904476b/101409/109938/two-puppies-tote-bag-double-cuteness-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

@@ -17,5 +17,5 @@ description: "Ear Radar Activated tee with the art from PAWS page 26. Printed wh
 blurb: "The art from “Ear Radar Activated” (PAWS page 26), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26dbc566e1161c904494e"
 etsy_listing_id: "4628587550"
-mockup_src: "https://images.printify.com/mockup/6af26dbc566e1161c904494e/18542/102044/happy-dog-t-shirt-ear-radar-activated-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26dbc566e1161c904494e/18542/92584/happy-dog-t-shirt-ear-radar-activated-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

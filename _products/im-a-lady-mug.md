@@ -17,5 +17,5 @@ description: "I’m a Lady mug with the art from PAWS page 16. Printed when you 
 blurb: "The art from “I’m a Lady” (PAWS page 16), on a ceramic mug. Printed when you order it."
 printify_id: "6af26d2cdfb4b5578a0e304f"
 etsy_listing_id: "4626945617"
-mockup_src: "https://images.printify.com/mockup/6af26d2cdfb4b5578a0e304f/65216/6310/fluffy-dog-mug-im-a-lady-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d2cdfb4b5578a0e304f/65216/71754/fluffy-dog-mug-im-a-lady-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

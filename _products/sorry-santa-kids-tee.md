@@ -17,5 +17,5 @@ description: "Sorry, Santa kids tee with the art from PAWS page 13. Printed when
 blurb: "The art from “Sorry, Santa” (PAWS page 13), on a kids' tee. Printed when you order it."
 printify_id: "6af26b6665e5e501d503c1b6"
 etsy_listing_id: "4619489966"
-mockup_src: "https://images.printify.com/mockup/6af26b6665e5e501d503c1b6/42519/105377/kids-christmas-labrador-t-shirt-sorry-santa-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26b6665e5e501d503c1b6/42519/109408/kids-christmas-labrador-t-shirt-sorry-santa-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

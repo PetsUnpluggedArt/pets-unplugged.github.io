@@ -17,5 +17,5 @@ description: "Sweetness Delivery tote bag with the art from PAWS page 28. Printe
 blurb: "The art from “Sweetness Delivery” (PAWS page 28), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26d0b3ed2916be40d2eef"
 etsy_listing_id: "4626506246"
-mockup_src: "https://images.printify.com/mockup/6af26d0b3ed2916be40d2eef/101409/93895/puppy-in-basket-tote-bag-sweetness-delivery-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d0b3ed2916be40d2eef/101409/109938/puppy-in-basket-tote-bag-sweetness-delivery-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

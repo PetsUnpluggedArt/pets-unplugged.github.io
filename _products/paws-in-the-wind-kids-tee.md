@@ -17,5 +17,5 @@ description: "Paws in the Wind kids tee with the art from PAWS page 6. Printed w
 blurb: "The art from “Paws in the Wind” (PAWS page 6), starring Rosco, on a kids' tee. Printed when you order it."
 printify_id: "6af26da49719512fd60ec02a"
 etsy_listing_id: "4628303809"
-mockup_src: "https://images.printify.com/mockup/6af26da49719512fd60ec02a/42519/105377/kids-road-trip-dog-t-shirt-paws-in-the-wind-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26da49719512fd60ec02a/42519/109408/kids-road-trip-dog-t-shirt-paws-in-the-wind-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

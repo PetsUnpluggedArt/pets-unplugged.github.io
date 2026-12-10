@@ -17,5 +17,5 @@ description: "Stop Looking at Me mug with the art from PAWS page 17. Printed whe
 blurb: "The art from “Stop Looking at Me” (PAWS page 17), on a ceramic mug. Printed when you order it."
 printify_id: "6af26cf13ed2916be40d2ed8"
 etsy_listing_id: "4626281193"
-mockup_src: "https://images.printify.com/mockup/6af26cf13ed2916be40d2ed8/65216/6310/fluffy-puppy-mug-stop-looking-at-me-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26cf13ed2916be40d2ed8/65216/71754/fluffy-puppy-mug-stop-looking-at-me-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

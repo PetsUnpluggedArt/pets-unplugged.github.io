@@ -17,5 +17,5 @@ description: "Comfort Zone tee with the art from PAWS page 8. Printed when you o
 blurb: "The art from “Comfort Zone” (PAWS page 8), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26c16ab5149d0fe0064c7"
 etsy_listing_id: "4622810997"
-mockup_src: "https://images.printify.com/mockup/6af26c16ab5149d0fe0064c7/18542/102044/doodle-puppy-t-shirt-comfort-zone-dog-line-art-shirt-doodle-puppy-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26c16ab5149d0fe0064c7/18542/92584/doodle-puppy-t-shirt-comfort-zone-dog-line-art-shirt-doodle-puppy-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

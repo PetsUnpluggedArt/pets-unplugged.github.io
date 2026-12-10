@@ -17,5 +17,5 @@ description: "The Secret Agent kids tee with the art from PAWS page 3. Printed w
 blurb: "The art from “The Secret Agent” (PAWS page 3), starring Maya, on a kids' tee. Printed when you order it."
 printify_id: "6af26d63963ef19c0a0c4d85"
 etsy_listing_id: "4627644330"
-mockup_src: "https://images.printify.com/mockup/6af26d63963ef19c0a0c4d85/42519/105377/kids-secret-agent-dog-t-shirt-the-secret-agent-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d63963ef19c0a0c4d85/42519/109408/kids-secret-agent-dog-t-shirt-the-secret-agent-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

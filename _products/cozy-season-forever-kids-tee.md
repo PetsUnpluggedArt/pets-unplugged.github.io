@@ -17,5 +17,5 @@ description: "Cozy Season Forever kids tee with the art from PAWS page 22. Print
 blurb: "The art from “Cozy Season Forever” (PAWS page 22), on a kids' tee. Printed when you order it."
 printify_id: "6af26b936060004898047547"
 etsy_listing_id: "4620318684"
-mockup_src: "https://images.printify.com/mockup/6af26b936060004898047547/42519/105377/kids-curly-puppy-t-shirt-cozy-season-forever-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26b936060004898047547/42519/109408/kids-curly-puppy-t-shirt-cozy-season-forever-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

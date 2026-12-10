@@ -17,5 +17,5 @@ description: "Music of Dreams tote bag with the art from PAWS page 5. Printed wh
 blurb: "The art from “Music of Dreams” (PAWS page 5), starring Melody, on a canvas tote bag. Printed when you order it."
 printify_id: "6af26d86606000489804780f"
 etsy_listing_id: "4627894653"
-mockup_src: "https://images.printify.com/mockup/6af26d86606000489804780f/101409/93895/dog-on-piano-tote-bag-music-of-dreams-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d86606000489804780f/101409/109938/dog-on-piano-tote-bag-music-of-dreams-dog-line-art-canvas-tote-dog-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

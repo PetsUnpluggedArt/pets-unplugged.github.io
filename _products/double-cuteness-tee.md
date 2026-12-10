@@ -17,5 +17,5 @@ description: "Double Cuteness tee with the art from PAWS page 19. Printed when y
 blurb: "The art from “Double Cuteness” (PAWS page 19), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26cc83ed2916be40d2e7c"
 etsy_listing_id: "4625812170"
-mockup_src: "https://images.printify.com/mockup/6af26cc83ed2916be40d2e7c/18542/102044/two-puppies-t-shirt-double-cuteness-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26cc83ed2916be40d2e7c/18542/92584/two-puppies-t-shirt-double-cuteness-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

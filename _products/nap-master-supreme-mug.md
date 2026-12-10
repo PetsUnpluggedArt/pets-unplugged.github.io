@@ -17,5 +17,5 @@ description: "Nap Master Supreme mug with the art from PAWS page 10. Printed whe
 blurb: "The art from “Nap Master Supreme” (PAWS page 10), starring Thomas, on a ceramic mug. Printed when you order it."
 printify_id: "6af26bc03ed2916be40d2d7c"
 etsy_listing_id: "4621102970"
-mockup_src: "https://images.printify.com/mockup/6af26bc03ed2916be40d2d7c/65216/6310/pug-mug-nap-master-supreme-dog-line-art-coffee-mug-pug-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26bc03ed2916be40d2d7c/65216/71754/pug-mug-nap-master-supreme-dog-line-art-coffee-mug-pug-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

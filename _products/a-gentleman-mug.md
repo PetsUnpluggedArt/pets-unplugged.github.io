@@ -17,5 +17,5 @@ description: "A Gentleman mug with the art from PAWS page 15. Printed when you o
 blurb: "The art from “A Gentleman” (PAWS page 15), on a ceramic mug. Printed when you order it."
 printify_id: "6af26c0b60600048980475b9"
 etsy_listing_id: "4622566824"
-mockup_src: "https://images.printify.com/mockup/6af26c0b60600048980475b9/65216/6310/basset-hound-mug-a-gentleman-dog-line-art-coffee-mug-basset-hound-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c0b60600048980475b9/65216/71754/basset-hound-mug-a-gentleman-dog-line-art-coffee-mug-basset-hound-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

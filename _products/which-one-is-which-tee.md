@@ -17,5 +17,5 @@ description: "Which One Is Which? tee with the art from PAWS page 11. Printed wh
 blurb: "The art from “Which One Is Which?” (PAWS page 11), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26d3b0e1ec3019d094f38"
 etsy_listing_id: "4627194479"
-mockup_src: "https://images.printify.com/mockup/6af26d3b0e1ec3019d094f38/18542/102044/twin-puppies-t-shirt-which-one-is-which-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26d3b0e1ec3019d094f38/18542/92584/twin-puppies-t-shirt-which-one-is-which-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

@@ -17,5 +17,5 @@ description: "Timing Fail tote bag with the art from PAWS page 23. Printed when 
 blurb: "The art from “Timing Fail” (PAWS page 23), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26c40dfb4b5578a0e2f0e"
 etsy_listing_id: "4623464363"
-mockup_src: "https://images.printify.com/mockup/6af26c40dfb4b5578a0e2f0e/101409/93895/golden-retriever-puppy-tote-bag-timing-fail-dog-line-art-canvas-tote-golden-retriever-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c40dfb4b5578a0e2f0e/101409/109938/golden-retriever-puppy-tote-bag-timing-fail-dog-line-art-canvas-tote-golden-retriever-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

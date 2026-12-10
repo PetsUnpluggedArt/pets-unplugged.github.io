@@ -17,5 +17,5 @@ description: "Rolls of Chaos tote bag with the art from PAWS page 7. Printed whe
 blurb: "The art from “Rolls of Chaos” (PAWS page 7), starring Lucky, on a canvas tote bag. Printed when you order it."
 printify_id: "6af25416bc9cdf480e09f722"
 etsy_listing_id: "4618961493"
-mockup_src: "https://images.printify.com/mockup/6af25416bc9cdf480e09f722/101409/93895/dachshund-tote-bag-rolls-of-chaos-dog-line-art-canvas-tote-dachshund-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af25416bc9cdf480e09f722/101409/109938/dachshund-tote-bag-rolls-of-chaos-dog-line-art-canvas-tote-dachshund-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

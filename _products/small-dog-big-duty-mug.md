@@ -17,5 +17,5 @@ description: "Small Dog, Big Duty mug with the art from PAWS page 25. Printed wh
 blurb: "The art from “Small Dog, Big Duty” (PAWS page 25), on a ceramic mug. Printed when you order it."
 printify_id: "6af26c2e60600048980475ea"
 etsy_listing_id: "4623214894"
-mockup_src: "https://images.printify.com/mockup/6af26c2e60600048980475ea/65216/6310/yorkie-mug-small-dog-big-duty-dog-line-art-coffee-mug-yorkie-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c2e60600048980475ea/65216/71754/yorkie-mug-small-dog-big-duty-dog-line-art-coffee-mug-yorkie-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

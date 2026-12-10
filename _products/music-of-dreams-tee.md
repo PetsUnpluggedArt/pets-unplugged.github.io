@@ -17,5 +17,5 @@ description: "Music of Dreams tee with the art from PAWS page 5. Printed when yo
 blurb: "The art from “Music of Dreams” (PAWS page 5), starring Melody, on a soft unisex tee. Printed when you order it."
 printify_id: "6af26d7b9719512fd60ebfe0"
 etsy_listing_id: "4627905852"
-mockup_src: "https://images.printify.com/mockup/6af26d7b9719512fd60ebfe0/18542/102044/dog-on-piano-t-shirt-music-of-dreams-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26d7b9719512fd60ebfe0/18542/92584/dog-on-piano-t-shirt-music-of-dreams-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

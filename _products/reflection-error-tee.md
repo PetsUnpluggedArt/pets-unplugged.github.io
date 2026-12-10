@@ -17,5 +17,5 @@ description: "Reflection Error tee with the art from PAWS page 24. Printed when 
 blurb: "The art from “Reflection Error” (PAWS page 24), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26dfbdfb4b5578a0e31c5"
 etsy_listing_id: "4629369252"
-mockup_src: "https://images.printify.com/mockup/6af26dfbdfb4b5578a0e31c5/18542/102044/puppy-at-the-pond-t-shirt-reflection-error-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26dfbdfb4b5578a0e31c5/18542/92584/puppy-at-the-pond-t-shirt-reflection-error-dog-line-art-shirt-dog-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

@@ -17,5 +17,5 @@ description: "Best Flower kids tee with the art from PAWS page 12. Printed when 
 blurb: "The art from “Best Flower” (PAWS page 12), starring Marta, on a kids' tee. Printed when you order it."
 printify_id: "6af26de1566e1161c904498d"
 etsy_listing_id: "4629079531"
-mockup_src: "https://images.printify.com/mockup/6af26de1566e1161c904498d/42519/105377/kids-garden-dog-t-shirt-best-flower-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26de1566e1161c904498d/42519/109408/kids-garden-dog-t-shirt-best-flower-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

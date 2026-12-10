@@ -17,5 +17,5 @@ description: "Paws in the Wind mug with the art from PAWS page 6. Printed when y
 blurb: "The art from “Paws in the Wind” (PAWS page 6), starring Rosco, on a ceramic mug. Printed when you order it."
 printify_id: "6af26daa6060004898047844"
 etsy_listing_id: "4628304139"
-mockup_src: "https://images.printify.com/mockup/6af26daa6060004898047844/65216/6310/road-trip-dog-mug-paws-in-the-wind-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26daa6060004898047844/65216/71754/road-trip-dog-mug-paws-in-the-wind-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

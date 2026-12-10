@@ -17,5 +17,5 @@ description: "Toy-Herding Practice tee with the art from PAWS page 2. Printed wh
 blurb: "The art from “Toy-Herding Practice” (PAWS page 2), starring Barnaby, on a soft unisex tee. Printed when you order it."
 printify_id: "6af26bcc0e1ec3019d094d19"
 etsy_listing_id: "4621371025"
-mockup_src: "https://images.printify.com/mockup/6af26bcc0e1ec3019d094d19/18542/102044/corgi-t-shirt-toy-herding-practice-dog-line-art-shirt-corgi-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26bcc0e1ec3019d094d19/18542/92584/corgi-t-shirt-toy-herding-practice-dog-line-art-shirt-corgi-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

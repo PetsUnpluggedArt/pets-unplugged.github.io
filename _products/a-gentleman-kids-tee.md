@@ -17,5 +17,5 @@ description: "A Gentleman kids tee with the art from PAWS page 15. Printed when 
 blurb: "The art from “A Gentleman” (PAWS page 15), on a kids' tee. Printed when you order it."
 printify_id: "6af26c060e1ec3019d094d68"
 etsy_listing_id: "4622566508"
-mockup_src: "https://images.printify.com/mockup/6af26c060e1ec3019d094d68/42519/105377/kids-basset-hound-t-shirt-a-gentleman-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c060e1ec3019d094d68/42519/109408/kids-basset-hound-t-shirt-a-gentleman-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

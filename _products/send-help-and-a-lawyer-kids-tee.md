@@ -17,5 +17,5 @@ description: "Send Help. And a Lawyer kids tee with the art from PAWS page 29. P
 blurb: "The art from “Send Help. And a Lawyer” (PAWS page 29), on a kids' tee. Printed when you order it."
 printify_id: "6af26be16060004898047598"
 etsy_listing_id: "4621855591"
-mockup_src: "https://images.printify.com/mockup/6af26be16060004898047598/42519/105377/kids-french-bulldog-t-shirt-send-help-and-a-lawyer-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26be16060004898047598/42519/109408/kids-french-bulldog-t-shirt-send-help-and-a-lawyer-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

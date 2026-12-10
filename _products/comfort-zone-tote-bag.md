@@ -17,5 +17,5 @@ description: "Comfort Zone tote bag with the art from PAWS page 8. Printed when 
 blurb: "The art from “Comfort Zone” (PAWS page 8), on a canvas tote bag. Printed when you order it."
 printify_id: "6af26c1b3ed2916be40d2ddb"
 etsy_listing_id: "4622811139"
-mockup_src: "https://images.printify.com/mockup/6af26c1b3ed2916be40d2ddb/101409/93895/doodle-puppy-tote-bag-comfort-zone-dog-line-art-canvas-tote-doodle-puppy-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26c1b3ed2916be40d2ddb/101409/109938/doodle-puppy-tote-bag-comfort-zone-dog-line-art-canvas-tote-doodle-puppy-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

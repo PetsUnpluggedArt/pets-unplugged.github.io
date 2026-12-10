@@ -17,5 +17,5 @@ description: "Best Flower mug with the art from PAWS page 12. Printed when you o
 blurb: "The art from “Best Flower” (PAWS page 12), starring Marta, on a ceramic mug. Printed when you order it."
 printify_id: "6af26de80e1ec3019d09507f"
 etsy_listing_id: "4629090370"
-mockup_src: "https://images.printify.com/mockup/6af26de80e1ec3019d09507f/65216/6310/garden-dog-mug-best-flower-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26de80e1ec3019d09507f/65216/71754/garden-dog-mug-best-flower-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

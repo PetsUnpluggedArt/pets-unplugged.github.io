@@ -17,5 +17,5 @@ description: "Send Help. And a Lawyer mug with the art from PAWS page 29. Printe
 blurb: "The art from “Send Help. And a Lawyer” (PAWS page 29), on a ceramic mug. Printed when you order it."
 printify_id: "6af26be63ed2916be40d2db9"
 etsy_listing_id: "4621855905"
-mockup_src: "https://images.printify.com/mockup/6af26be63ed2916be40d2db9/65216/6310/french-bulldog-mug-send-help-and-a-lawyer-dog-line-art-coffee-mug-french-bulldog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26be63ed2916be40d2db9/65216/71754/french-bulldog-mug-send-help-and-a-lawyer-dog-line-art-coffee-mug-french-bulldog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

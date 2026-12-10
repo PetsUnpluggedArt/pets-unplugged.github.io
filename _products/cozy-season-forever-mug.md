@@ -17,5 +17,5 @@ description: "Cozy Season Forever mug with the art from PAWS page 22. Printed wh
 blurb: "The art from “Cozy Season Forever” (PAWS page 22), on a ceramic mug. Printed when you order it."
 printify_id: "6af26b97566e1161c9044633"
 etsy_listing_id: "4620319066"
-mockup_src: "https://images.printify.com/mockup/6af26b97566e1161c9044633/65216/6310/curly-puppy-mug-cozy-season-forever-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26b97566e1161c9044633/65216/71754/curly-puppy-mug-cozy-season-forever-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

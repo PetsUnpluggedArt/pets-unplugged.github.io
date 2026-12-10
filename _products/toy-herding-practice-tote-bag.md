@@ -17,5 +17,5 @@ description: "Toy-Herding Practice tote bag with the art from PAWS page 2. Print
 blurb: "The art from “Toy-Herding Practice” (PAWS page 2), starring Barnaby, on a canvas tote bag. Printed when you order it."
 printify_id: "6af26bd0dfb4b5578a0e2e98"
 etsy_listing_id: "4621371195"
-mockup_src: "https://images.printify.com/mockup/6af26bd0dfb4b5578a0e2e98/101409/93895/corgi-tote-bag-toy-herding-practice-dog-line-art-canvas-tote-corgi-lover-gift-reusable-bag.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26bd0dfb4b5578a0e2e98/101409/109938/corgi-tote-bag-toy-herding-practice-dog-line-art-canvas-tote-corgi-lover-gift-reusable-bag.jpg?camera_label=person-3-front"
 ---

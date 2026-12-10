@@ -17,5 +17,5 @@ description: "Sorry, Santa mug with the art from PAWS page 13. Printed when you 
 blurb: "The art from “Sorry, Santa” (PAWS page 13), on a ceramic mug. Printed when you order it."
 printify_id: "6af26b6b6060004898047522"
 etsy_listing_id: "4619482901"
-mockup_src: "https://images.printify.com/mockup/6af26b6b6060004898047522/65216/6310/christmas-labrador-mug-sorry-santa-dog-line-art-coffee-mug-labrador-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26b6b6060004898047522/65216/71754/christmas-labrador-mug-sorry-santa-dog-line-art-coffee-mug-labrador-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

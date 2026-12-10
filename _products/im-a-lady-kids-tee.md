@@ -17,5 +17,5 @@ description: "I’m a Lady kids tee with the art from PAWS page 16. Printed when
 blurb: "The art from “I’m a Lady” (PAWS page 16), on a kids' tee. Printed when you order it."
 printify_id: "6af26d26dfb4b5578a0e303f"
 etsy_listing_id: "4626945343"
-mockup_src: "https://images.printify.com/mockup/6af26d26dfb4b5578a0e303f/42519/105377/kids-fluffy-dog-t-shirt-im-a-lady-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26d26dfb4b5578a0e303f/42519/109408/kids-fluffy-dog-t-shirt-im-a-lady-dog-line-art-shirt-color-me-tee-puppy-gift-for-kids.jpg?camera_label=person-2-front"
 ---

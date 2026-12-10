@@ -17,5 +17,5 @@ description: "A Duet mug with the art from PAWS page 14. Printed when you order 
 blurb: "The art from “A Duet” (PAWS page 14), on a ceramic mug. Printed when you order it."
 printify_id: "6af26cb6ab5149d0fe006564"
 etsy_listing_id: "4625531403"
-mockup_src: "https://images.printify.com/mockup/6af26cb6ab5149d0fe006564/65216/6310/sleeping-puppies-mug-a-duet-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=front"
+mockup_src: "https://images.printify.com/mockup/6af26cb6ab5149d0fe006564/65216/71754/sleeping-puppies-mug-a-duet-dog-line-art-coffee-mug-dog-lover-gift-11oz-or-15oz.jpg?camera_label=context-7"
 ---

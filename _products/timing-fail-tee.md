@@ -17,5 +17,5 @@ description: "Timing Fail tee with the art from PAWS page 23. Printed when you o
 blurb: "The art from “Timing Fail” (PAWS page 23), on a soft unisex tee. Printed when you order it."
 printify_id: "6af26c3a0e1ec3019d094da2"
 etsy_listing_id: "4623464167"
-mockup_src: "https://images.printify.com/mockup/6af26c3a0e1ec3019d094da2/18542/102044/golden-retriever-puppy-t-shirt-timing-fail-dog-line-art-shirt-golden-retriever-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af26c3a0e1ec3019d094da2/18542/92584/golden-retriever-puppy-t-shirt-timing-fail-dog-line-art-shirt-golden-retriever-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---

@@ -17,5 +17,5 @@ description: "Rolls of Chaos tee with the art from PAWS page 7. Printed when you
 blurb: "The art from “Rolls of Chaos” (PAWS page 7), starring Lucky, on a soft unisex tee. Printed when you order it."
 printify_id: "6af25410d54c0aed2a07e75c"
 etsy_listing_id: "4618961275"
-mockup_src: "https://images.printify.com/mockup/6af25410d54c0aed2a07e75c/18542/102044/dachshund-t-shirt-rolls-of-chaos-dog-line-art-shirt-dachshund-lover-gift-unisex-tee.jpg?camera_label=front-2"
+mockup_src: "https://images.printify.com/mockup/6af25410d54c0aed2a07e75c/18542/92584/dachshund-t-shirt-rolls-of-chaos-dog-line-art-shirt-dachshund-lover-gift-unisex-tee.jpg?camera_label=lifestyle"
 ---
